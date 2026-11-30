@@ -17,7 +17,7 @@ SyncChef 是面向三人共享厨房的多智能体强化学习方法。三名�
 | [training](reproduction/syncchef/training/) | 团队训练奖励与工序进展的计算。 |
 | [evaluation](reproduction/syncchef/evaluation/) | 从每局终局 `info["metrics"]` 聚合四项运行指标。 |
 
-[HuCooked 环境子模块](https://github.com/rain-xhy/hucooked/tree/508bcbf066216acb7bb66bdd2ecf9148bf73c7c1) 提供三人厨房规则、状态与渲染。课程评估使用 13,162,308 步的 SyncChef 权重。两个条件使用同一布局，每局 300 步，每份送达订单计 20 分。
+[HuCooked 环境子模块](https://github.com/rain-xhy/hucooked/tree/de37e0818c2e76311e105ab8689e5162bd84133f) 提供三人厨房规则、状态与渲染。课程评估使用 13,162,308 步的 SyncChef 权重。两个条件使用同一布局，每局 300 步，每份送达订单计 20 分。
 
 | 连续混合订单条件 | 局数 | 平均出餐数 | 平均团队得分 | 同步成功率 | 平均同步等待步数 |
 | --- | ---: | ---: | ---: | ---: | ---: |
