@@ -1,0 +1,280 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 618" width="1060" height="618" data-generator="fireworks-tech-graph" data-schema-version="1" data-text-metrics="heuristic-v1" data-style-id="4" data-visual-theme="Notion Clean" data-diagram-type="architecture" data-motion-scene="" data-semantic-profile="generic" data-semantic-valid="true" data-quality-profile="standard" data-max-bends-per-edge="12" data-max-total-bends="100" data-max-route-stretch="5.0" data-max-bridged-crossings="8" data-min-node-gap="0.0" data-min-container-gutter="0.0" data-min-label-clearance="2.0" data-min-segment-length="0.0">
+  <defs>
+    <marker id="arrowBlue" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowPurple" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#8b5cf6"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#10b981"/>
+    </marker>
+    <marker id="arrowGray" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9ca3af"/>
+    </marker>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'SimHei', sans-serif; }
+      .title { font-size: 23px; font-weight: 700; fill: #111827; }
+      .section { font-size: 16px; font-weight: 700; fill: #111827; letter-spacing: 0.03em; }
+      .sub-section { font-size: 12px; font-weight: 600; fill: #6b7280; }
+      .sub-section-blue { font-size: 12.5px; font-weight: 700; fill: #2563eb; }
+      .node-title { font-size: 15px; font-weight: 600; fill: #111827; }
+      .node-sm { font-size: 13.5px; font-weight: 500; fill: #111827; }
+      .node-xs { font-size: 13px; font-weight: 500; fill: #1f2937; }
+      .chip-selected { font-size: 13px; font-weight: 600; fill: #1d4ed8; }
+      .chip-muted { font-size: 12.5px; font-weight: 400; fill: #6b7280; }
+      .arrow-label { font-size: 12.5px; font-weight: 500; fill: #374151; }
+      .legend { font-size: 12px; font-weight: 500; fill: #6b7280; }
+      .footnote { font-size: 11.5px; font-weight: 400; fill: #9ca3af; }
+      @keyframes flowDash {
+        from { stroke-dashoffset: 14; }
+        to { stroke-dashoffset: 0; }
+      }
+      .flow-main {
+        stroke-dasharray: 8 6;
+        stroke-dashoffset: 14;
+        animation: flowDash 0.7s linear infinite;
+      }
+      .flow-internal {
+        stroke-dasharray: 4 3;
+        stroke-dashoffset: 7;
+        animation: flowDash 0.7s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <rect data-graph-role="background" width="1060" height="618" fill="#ffffff"/>
+
+  <!-- Clean Single-Line Title -->
+  <text x="32" y="36" class="title">胡闹厨房强化学习系统总体架构图</text>
+
+  <!-- ==================== ZONE 1: 策略与模型层 ==================== -->
+  <g id="zone-strategy" data-graph-role="container" data-container-id="zone-strategy" data-graph-bounds="32,54,632,204">
+    <rect data-graph-role="container" x="32" y="54" width="600" height="150" rx="6" fill="none" stroke="#d1d5db" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <text x="48" y="76" class="section">策略与模型层</text>
+
+    <!-- 3x2 Model Grid: Row 1 (高层策略 - 柔和蓝) -->
+    <g id="node-acac" data-graph-role="node" data-node-id="acac">
+      <rect x="52" y="88" width="146" height="42" rx="4" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.3"/>
+      <text x="125" y="115" text-anchor="middle" class="node-title">ACAC</text>
+    </g>
+    <g id="node-haha" data-graph-role="node" data-node-id="haha">
+      <rect x="214" y="88" width="146" height="42" rx="4" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.3"/>
+      <text x="287" y="115" text-anchor="middle" class="node-title">HAHA</text>
+    </g>
+    <g id="node-e3t" data-graph-role="node" data-node-id="e3t">
+      <rect x="376" y="88" width="146" height="42" rx="4" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.3"/>
+      <text x="449" y="115" text-anchor="middle" class="node-title">E3T</text>
+    </g>
+
+    <!-- 3x2 Model Grid: Row 2 (原始动作策略 - 柔和紫) -->
+    <g id="node-nestrl" data-graph-role="node" data-node-id="nestrl">
+      <rect x="52" y="144" width="146" height="42" rx="4" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.3"/>
+      <text x="125" y="171" text-anchor="middle" class="node-title">NestRL</text>
+    </g>
+    <g id="node-mat" data-graph-role="node" data-node-id="mat">
+      <rect x="214" y="144" width="146" height="42" rx="4" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.3"/>
+      <text x="287" y="171" text-anchor="middle" class="node-title">MAT</text>
+    </g>
+    <g id="node-stq" data-graph-role="node" data-node-id="stq">
+      <rect x="376" y="144" width="146" height="42" rx="4" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.3"/>
+      <text x="449" y="171" text-anchor="middle" class="node-title">STQ 基线</text>
+    </g>
+
+    <!-- Standing Vertical Card: 规则教师 -->
+    <g id="node-teacher" data-graph-role="node" data-node-id="teacher">
+      <rect x="540" y="88" width="72" height="98" rx="4" fill="#f9fafb" stroke="#cbd5e1" stroke-width="1.3"/>
+      <text x="576" y="111" text-anchor="middle" class="node-title">规</text>
+      <text x="576" y="131" text-anchor="middle" class="node-title">则</text>
+      <text x="576" y="151" text-anchor="middle" class="node-title">教</text>
+      <text x="576" y="171" text-anchor="middle" class="node-title">师</text>
+    </g>
+  </g>
+
+  <!-- ==================== ZONE 2: 胡闹厨房仿真环境核心 ==================== -->
+  <g id="zone-env" data-graph-role="container" data-container-id="zone-env" data-graph-bounds="32,258,632,562">
+    <rect data-graph-role="container" x="32" y="258" width="600" height="304" rx="6" fill="none" stroke="#d1d5db" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <text x="48" y="279" class="section">胡闹厨房仿真环境核心</text>
+
+    <!-- Tier 1: 并行接口适配层 -->
+    <g id="node-adapter" data-graph-role="node" data-node-id="adapter">
+      <rect x="52" y="290" width="560" height="36" rx="4" fill="#f9fafb" stroke="#cbd5e1" stroke-width="1.2"/>
+      <text x="332" y="314" text-anchor="middle" class="node-title">并行接口适配层</text>
+    </g>
+
+    <!-- Arrow: 并行接口适配层 -> 仿真内核 -->
+    <path d="M 332 326 L 332 346" fill="none" stroke="#9ca3af" stroke-width="1.3" marker-end="url(#arrowGray)"/>
+
+    <!-- Tier 2: 胡闹厨房仿真内核 (拆 3 块) -->
+    <g id="subzone-kernel" data-graph-role="container" data-container-id="subzone-kernel">
+      <rect data-graph-role="container" x="52" y="348" width="560" height="74" rx="4" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.4"/>
+      <text x="66" y="367" class="sub-section-blue">胡闹厨房仿真内核</text>
+
+      <g id="node-rules" data-graph-role="node" data-node-id="rules">
+        <rect x="66" y="375" width="168" height="36" rx="4" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.1"/>
+        <text x="150" y="398" text-anchor="middle" class="node-sm">规则与步进引擎</text>
+      </g>
+      <g id="node-obs" data-graph-role="node" data-node-id="obs">
+        <rect x="248" y="375" width="168" height="36" rx="4" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.1"/>
+        <text x="332" y="398" text-anchor="middle" class="node-sm">观测特征编码</text>
+      </g>
+      <g id="node-snap" data-graph-role="node" data-node-id="snap">
+        <rect x="430" y="375" width="168" height="36" rx="4" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.1"/>
+        <text x="514" y="398" text-anchor="middle" class="node-sm">快照与状态校验</text>
+      </g>
+    </g>
+
+    <!-- Arrows: 仿真内核 -> 状态模型 & 地图库 -->
+    <path d="M 134 422 L 134 442" fill="none" stroke="#9ca3af" stroke-width="1.3" marker-end="url(#arrowGray)"/>
+    <path d="M 422 422 L 422 442" fill="none" stroke="#9ca3af" stroke-width="1.3" marker-end="url(#arrowGray)"/>
+
+    <!-- Tier 3 Left: 状态模型打包 (环境配置 + 动态状态与指标) -->
+    <g id="subzone-state" data-graph-role="container" data-container-id="subzone-state">
+      <rect data-graph-role="container" x="52" y="444" width="166" height="104" rx="4" fill="#fafafa" stroke="#cbd5e1" stroke-width="1.1" stroke-dasharray="4 3"/>
+      <text x="64" y="463" class="sub-section">状态模型</text>
+
+      <g id="node-config" data-graph-role="node" data-node-id="config">
+        <rect x="64" y="471" width="142" height="30" rx="4" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.1"/>
+        <text x="135" y="491" text-anchor="middle" class="node-xs">环境配置</text>
+      </g>
+      <g id="node-state" data-graph-role="node" data-node-id="state">
+        <rect x="64" y="508" width="142" height="30" rx="4" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.1"/>
+        <text x="135" y="528" text-anchor="middle" class="node-xs">动态状态与指标</text>
+      </g>
+    </g>
+
+    <!-- Tier 3 Right: 地图库 -->
+    <g id="subzone-maps" data-graph-role="container" data-container-id="subzone-maps">
+      <rect data-graph-role="container" x="234" y="444" width="378" height="104" rx="4" fill="#fafafa" stroke="#cbd5e1" stroke-width="1.1" stroke-dasharray="4 3"/>
+      <text x="248" y="463" class="sub-section">地图库</text>
+
+      <!-- Highlighted selected shared map -->
+      <rect x="248" y="471" width="168" height="30" rx="4" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.4"/>
+      <text x="332" y="491" text-anchor="middle" class="chip-selected">胡闹厨房共用地图</text>
+
+      <!-- Other small maps -->
+      <rect x="430" y="471" width="168" height="30" rx="4" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.1"/>
+      <text x="514" y="491" text-anchor="middle" class="chip-muted">狭窄厨房</text>
+
+      <rect x="248" y="508" width="168" height="30" rx="4" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.1"/>
+      <text x="332" y="528" text-anchor="middle" class="chip-muted">非对称厨房</text>
+
+      <rect x="430" y="508" width="168" height="30" rx="4" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.1"/>
+      <text x="514" y="528" text-anchor="middle" class="chip-muted">其他扩展地图</text>
+    </g>
+  </g>
+
+  <!-- ==================== ZONE 3: 评测与归档 ==================== -->
+  <g id="zone-eval" data-graph-role="container" data-container-id="zone-eval" data-graph-bounds="724,54,1028,220">
+    <rect data-graph-role="container" x="724" y="54" width="304" height="166" rx="6" fill="none" stroke="#d1d5db" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <text x="740" y="76" class="section">评测与归档</text>
+
+    <g id="node-ckpt" data-graph-role="node" data-node-id="ckpt">
+      <rect x="742" y="88" width="126" height="38" rx="4" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2"/>
+      <text x="805" y="112" text-anchor="middle" class="node-sm">权重清单</text>
+    </g>
+    <g id="node-csv" data-graph-role="node" data-node-id="csv">
+      <rect x="884" y="88" width="126" height="38" rx="4" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2"/>
+      <text x="947" y="112" text-anchor="middle" class="node-sm">指标归档与绘图</text>
+    </g>
+    <g id="node-eval" data-graph-role="node" data-node-id="eval">
+      <rect x="742" y="160" width="268" height="44" rx="4" fill="#ffffff" stroke="#10b981" stroke-width="1.4"/>
+      <text x="876" y="188" text-anchor="middle" class="node-title">统一口径离线评测</text>
+    </g>
+
+    <!-- Internal Eval Flows -->
+    <path d="M 805 126 L 805 158" fill="none" stroke="#9ca3af" stroke-width="1.3" marker-end="url(#arrowGray)"/>
+    <text x="813" y="147" class="arrow-label">加载</text>
+
+    <path d="M 947 160 L 947 128" fill="none" stroke="#9ca3af" stroke-width="1.3" marker-end="url(#arrowGray)"/>
+    <text x="955" y="147" class="arrow-label">汇总</text>
+  </g>
+
+  <!-- ==================== ZONE 4: 三维回放 ==================== -->
+  <g id="zone-replay" data-graph-role="container" data-container-id="zone-replay" data-graph-bounds="724,258,1028,562">
+    <rect data-graph-role="container" x="724" y="258" width="304" height="304" rx="6" fill="none" stroke="#d1d5db" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <text x="740" y="280" class="section">三维回放</text>
+
+    <!-- Layer 1 -->
+    <g id="node-parser" data-graph-role="node" data-node-id="parser">
+      <rect x="742" y="296" width="268" height="44" rx="4" fill="#f9fafb" stroke="#cbd5e1" stroke-width="1.2"/>
+      <text x="876" y="324" text-anchor="middle" class="node-title">轨迹解析与协议转换</text>
+    </g>
+
+    <!-- Layer 2 -->
+    <g id="node-timeline" data-graph-role="node" data-node-id="timeline">
+      <rect x="742" y="394" width="128" height="44" rx="4" fill="#f9fafb" stroke="#cbd5e1" stroke-width="1.2"/>
+      <text x="806" y="421" text-anchor="middle" class="node-sm">回放控制与时间轴</text>
+    </g>
+    <g id="node-live" data-graph-role="node" data-node-id="live">
+      <rect x="882" y="394" width="128" height="44" rx="4" fill="#f9fafb" stroke="#cbd5e1" stroke-width="1.2"/>
+      <text x="946" y="421" text-anchor="middle" class="node-sm">实时联机与大厅</text>
+    </g>
+
+    <!-- Layer 3 -->
+    <g id="node-render" data-graph-role="node" data-node-id="render">
+      <rect x="742" y="494" width="268" height="48" rx="4" fill="#f0fdf4" stroke="#10b981" stroke-width="1.4"/>
+      <text x="876" y="524" text-anchor="middle" class="node-title">三维场景渲染引擎</text>
+    </g>
+
+    <!-- Internal Frontend Flows -->
+    <path d="M 806 340 L 806 392" fill="none" stroke="#9ca3af" stroke-width="1.3" marker-end="url(#arrowGray)"/>
+    <path d="M 806 438 L 806 492" fill="none" stroke="#9ca3af" stroke-width="1.3" marker-end="url(#arrowGray)"/>
+    <path d="M 946 438 L 946 492" fill="none" stroke="#9ca3af" stroke-width="1.3" marker-end="url(#arrowGray)"/>
+  </g>
+
+  <!-- ==================== ZONE-TO-ZONE ARROWS (3 Soft Semantic Accents) ==================== -->
+  <!-- 1. 策略与模型层 -> 仿真核心 (联合动作 - 蓝) -->
+  <g data-graph-role="edge" data-edge-id="zone-action">
+    <path class="flow-main" d="M 220 204 L 220 256" fill="none" stroke="#3b82f6" stroke-width="1.9" marker-end="url(#arrowBlue)"/>
+    <text x="208" y="235" text-anchor="end" class="arrow-label">联合动作</text>
+  </g>
+
+  <!-- 2. 仿真核心 -> 策略与模型层 (观测与奖励反馈 - 紫虚线) -->
+  <g data-graph-role="edge" data-edge-id="zone-feedback">
+    <path class="flow-main" d="M 424 258 L 424 206" fill="none" stroke="#8b5cf6" stroke-width="1.9" marker-end="url(#arrowPurple)"/>
+    <text x="436" y="235" text-anchor="start" class="arrow-label">观测与奖励反馈</text>
+  </g>
+
+  <!-- 3. 策略与模型层 -> 评测与归档 (模型与权重 - 绿) -->
+  <g data-graph-role="edge" data-edge-id="zone-model-eval">
+    <path class="flow-main" d="M 632 124 L 722 124" fill="none" stroke="#10b981" stroke-width="1.9" marker-end="url(#arrowGreen)"/>
+    <text x="678" y="114" text-anchor="middle" class="arrow-label">模型与权重</text>
+  </g>
+
+  <!-- 4. 仿真核心 -> 评测与归档 (评测交互 - 紫虚线) -->
+  <g data-graph-role="edge" data-edge-id="zone-env-eval">
+    <path class="flow-main" d="M 632 332 L 678 332 L 678 184 L 722 184" fill="none" stroke="#8b5cf6" stroke-width="1.9" marker-end="url(#arrowPurple)"/>
+    <rect x="646" y="244" width="64" height="20" rx="3" fill="#ffffff"/>
+    <text x="678" y="259" text-anchor="middle" class="arrow-label">评测交互</text>
+  </g>
+
+  <!-- 5. 仿真核心 -> 三维回放前端 (对局轨迹 - 绿) -->
+  <g data-graph-role="edge" data-edge-id="zone-env-replay">
+    <path class="flow-main" d="M 632 430 L 722 430" fill="none" stroke="#10b981" stroke-width="1.9" marker-end="url(#arrowGreen)"/>
+    <text x="678" y="420" text-anchor="middle" class="arrow-label">对局轨迹</text>
+  </g>
+
+  <!-- 6. 评测与归档 -> 三维回放前端 (评测轨迹 - 绿) -->
+  <g data-graph-role="edge" data-edge-id="zone-eval-replay">
+    <path class="flow-main" d="M 876 220 L 876 256" fill="none" stroke="#10b981" stroke-width="1.9" marker-end="url(#arrowGreen)"/>
+    <text x="886" y="243" text-anchor="start" class="arrow-label">评测轨迹</text>
+  </g>
+
+  <!-- ==================== COMPACT LEGEND & FOOTER ==================== -->
+  <g id="legend" data-graph-role="legend">
+    <line x1="32" y1="588" x2="58" y2="588" stroke="#3b82f6" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+    <text x="66" y="592" class="legend">动作下发</text>
+
+    <line x1="136" y1="588" x2="162" y2="588" stroke="#8b5cf6" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#arrowPurple)"/>
+    <text x="170" y="592" class="legend">观测反馈与评测交互</text>
+
+    <line x1="304" y1="588" x2="330" y2="588" stroke="#10b981" stroke-width="1.8" marker-end="url(#arrowGreen)"/>
+    <text x="338" y="592" class="legend">权重与轨迹输出</text>
+
+    <line x1="448" y1="588" x2="474" y2="588" stroke="#9ca3af" stroke-width="1.3" marker-end="url(#arrowGray)"/>
+    <text x="482" y="592" class="legend">内部模块依赖</text>
+
+    <text x="1028" y="592" text-anchor="end" class="footnote">浅蓝=高层策略 · 浅紫=原始动作策略 · 浅绿=评测与渲染</text>
+  </g>
+</svg>
