@@ -1,4 +1,4 @@
-"""SyncChef team rewards at each kitchen step."""
+"""ACAC-Sync team rewards at each kitchen step."""
 
 from overcooked_ai_py.cooperative.shared import INTERACT
 from overcooked_ai_py.cooperative.shared.layouts import STATIONS

@@ -1,6 +1,6 @@
-# SyncChef 协同厨师
+# ACAC-Sync
 
-SyncChef 是面向三人共享厨房的多智能体强化学习方法。三名厨师并行完成主菜、配菜和送餐工序。普通订单由一名厨师卸锅。联合订单要求两名厨师在锅的左右操作位同一步交互，第三名厨师可继续备餐或送餐。三人使用相同的动作接口。
+ACAC-Sync 是面向三人共享厨房的多智能体强化学习方法。三名厨师并行完成主菜、配菜和送餐工序。普通订单由一名厨师卸锅。联合订单要求两名厨师在锅的左右操作位同一步交互，第三名厨师可继续备餐或送餐。三人使用相同的动作接口。
 
 ## 方法流程
 
@@ -12,29 +12,29 @@ SyncChef 是面向三人共享厨房的多智能体强化学习方法。三名�
 
 | 目录 | 内容 |
 | --- | --- |
-| [policy](reproduction/syncchef/policy/) | 到位预测、动作评分与开局分工网络。 |
-| [macro_actions](reproduction/syncchef/macro_actions/) | 6 个原始动作、11 个工位选项和 1 个连续切菜选项。 |
-| [training](reproduction/syncchef/training/) | 团队训练奖励与工序进展的计算。 |
-| [evaluation](reproduction/syncchef/evaluation/) | 从每局终局 `info["metrics"]` 聚合四项运行指标。 |
+| [policy](reproduction/acac_sync/policy/) | 到位预测、动作评分与开局分工网络。 |
+| [macro_actions](reproduction/acac_sync/macro_actions/) | 6 个原始动作、11 个工位选项和 1 个连续切菜选项。 |
+| [training](reproduction/acac_sync/training/) | 团队训练奖励与工序进展的计算。 |
+| [evaluation](reproduction/acac_sync/evaluation/) | 从每局终局 `info["metrics"]` 聚合四项运行指标。 |
 
-[HuCooked 环境子模块](https://github.com/rain-xhy/hucooked/tree/de37e0818c2e76311e105ab8689e5162bd84133f) 提供三人厨房规则、状态与渲染。课程评估使用 13,162,308 步的 SyncChef 权重。两个条件使用同一布局，每局 300 步，每份送达订单计 20 分。
+[HuCooked 环境子模块](https://github.com/rain-xhy/hucooked/tree/de37e0818c2e76311e105ab8689e5162bd84133f) 提供三人厨房规则、状态与渲染。课程评估使用 13,162,308 步的 ACAC-Sync 权重。两个条件使用同一布局，每局 300 步，每份送达订单计 20 分。
 
 | 连续混合订单条件 | 局数 | 平均出餐数 | 平均团队得分 | 同步成功率 | 平均同步等待步数 |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 标准开局 | 96 | 21.00 | 420.00 | 30.05% | 25.51 |
 | 开局站位扰动 | 96 | 20.49 | 409.79 | 28.24% | 25.16 |
 
-同步成功率为整组成功双人卸锅次数除以合格尝试步数。等待步数按局统计联合菜已煮熟、装配主菜槽有空位且该步未成功卸锅的步数。[评估汇总 CSV](reproduction/syncchef/results/mixed_orders_summary.csv)另含不同种子上的参考评估。
+同步成功率为整组成功双人卸锅次数除以合格尝试步数。等待步数按局统计联合菜已煮熟、装配主菜槽有空位且该步未成功卸锅的步数。[评估汇总 CSV](reproduction/acac_sync/results/mixed_orders_summary.csv)另含不同种子上的参考评估。
 
 ## 运行画面
 
-下列截图取自同一局 SyncChef 运行，种子为 `43605504`。第 20 步两名厨师同步卸锅，第三名厨师把配菜放上切菜台。第 300 步共交付 21 份餐，获得 420 分。
+下列截图取自同一局 ACAC-Sync 运行，种子为 `43605504`。第 20 步两名厨师同步卸锅，第三名厨师把配菜放上切菜台。第 300 步共交付 21 份餐，获得 420 分。
 
 | 输入 | 中间处理 | 输出 |
 | --- | --- | --- |
-| [初始厨房和订单](reproduction/syncchef/demo/input.png) | [同步卸锅和并行备料](reproduction/syncchef/demo/processing.png) | [出餐和最终得分](reproduction/syncchef/demo/output.png) |
+| [初始厨房和订单](reproduction/acac_sync/demo/input.png) | [同步卸锅和并行备料](reproduction/acac_sync/demo/processing.png) | [出餐和最终得分](reproduction/acac_sync/demo/output.png) |
 
-[三人共享厨房回放 MP4](reproduction/syncchef/demo/shared_kitchen_replay.mp4)由环境内置规则队伍生成，用于展示游戏工序。小组的 [Unity 3D 回放器](https://github.com/LynxPeng/Better-replay-frontend-of-overcook-ai/tree/dc3a7f41c64a22e893d18504c7064d569337bbf4)可在对应子模块查看。
+[三人共享厨房回放 MP4](reproduction/acac_sync/demo/shared_kitchen_replay.mp4)由环境内置规则队伍生成，用于展示游戏工序。小组的 [Unity 3D 回放器](https://github.com/LynxPeng/Better-replay-frontend-of-overcook-ai/tree/dc3a7f41c64a22e893d18504c7064d569337bbf4)可在对应子模块查看。
 
 ## 技术来源
 

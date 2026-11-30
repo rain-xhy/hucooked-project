@@ -1,4 +1,4 @@
-"""SyncChef policy scoring with teammate arrival forecasts."""
+"""ACAC-Sync policy scoring with teammate arrival forecasts."""
 
 import torch
 from torch import nn
