@@ -1,4 +1,4 @@
-"""Arrival forecasting and the action-score residual used by Ours."""
+"""SyncChef policy scoring with teammate arrival forecasts."""
 
 import torch
 from torch import nn

@@ -1,4 +1,4 @@
-"""Physical-step reward terms used by the Ours training environment."""
+"""SyncChef team rewards at each kitchen step."""
 
 from overcooked_ai_py.cooperative.shared import INTERACT
 from overcooked_ai_py.cooperative.shared.layouts import STATIONS
